@@ -1,3 +1,35 @@
+:root {
+    --background: #303B65;
+    --text: #B0C3DD;
+    --selection: #485899;
+    --peach: #F8E1B0;
+    --green: #86C095;
+    --default-cursor: url(/img/default.png), default;
+    --pointer-cursor: url(/img/pointer.png), default;
+    --font-display: HDMC;
+    --font-mono: HDMM;
+    --font-ui: RGMF;
+    --font-weight: 100;
+    --default: 0;
+    --margin: 0 auto;
+    --line-height: 1.5;
+    --letter-spacing: 0.1em;
+    --line: 1px dashed;
+    --space-xs: -10px;
+    --space-sm: 20px;
+    --space-md: 30px;
+    --space-lg: 40px;
+    --space-xl: 50px;
+    --padding-sm: 1vh;
+    --padding-md: 5vh;
+    --padding-lg: 7vh;
+    --width-xs: 50%;
+    --width-sm: 60%;
+    --width-md: 70%;
+    --width-lg: 80%;
+    --standard: 100%;
+}
+
 @font-face {
     font-family: HDMC;
     src: url(/fonts/HDMicrobic-Condensed.otf);
@@ -24,38 +56,6 @@ body {
     overflow-x: hidden;
     background: var(--background);
     cursor: var(--default-cursor);
-}
-
-:root {
-    --background: #303B65;
-    --text: #B0C3DD;
-    --selection: #485899;
-    --apricot: #F8E1B0;
-    --green: #86C095;
-    --default-cursor: url(/img/default.png), default;
-    --pointer-cursor: url(/img/pointer.png), default;
-    --font-display: HDMC;
-    --font-mono: HDMM;
-    --font-ui: RGMF;
-    --font-weight: 100;
-    --default: 0;
-    --margin: 0 auto;
-    --line-height: 1.5;
-    --letter-spacing: 0.1em;
-    --line-weight: 1px;
-    --space-xs: -10px;
-    --space-sm: 20px;
-    --space-md: 30px;
-    --space-lg: 40px;
-    --space-xl: 50px;
-    --padding-sm: 1vh;
-    --padding-md: 5vh;
-    --padding-lg: 7vh;
-    --width-xs: 50%;
-    --width-sm: 60%;
-    --width-md: 70%;
-    --width-lg: 80%;
-    --standard: 100%;
 }
 
 ::selection {
@@ -97,26 +97,24 @@ p {
 }
 
 .hr {
-    width: var(--standard);
-    height: var(--line-weight);
-    background-color: var(--text);
     border: none;
+    border-top: var(--line) var(--text);
     margin-top: var(--space-xs);
     margin-bottom: var(--space-lg);
 }
 
-.text-apricot { color: var(--apricot); }
+.text-peach { color: var(--peach); }
 .text-green { color: var(--green); }
+
+.header {
+    padding: var(--padding-md) var(--default) var(--padding-sm);
+    text-align: center;
+}
 
 .container {
     width: var(--width-xs);
     margin: var(--margin);
     line-height: var(--line-height);
-}
-
-.header {
-    padding: var(--padding-md) var(--default) var(--padding-sm);
-    text-align: center;
 }
 
 .socials {

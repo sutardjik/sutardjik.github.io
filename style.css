@@ -4,8 +4,8 @@
     --selection: #485899;
     --peach: #F8E1B0;
     --green: #86C095;
-    --default-cursor: url(/img/default.png), default;
-    --pointer-cursor: url(/img/pointer.png), default;
+    --default-cursor: url(./img/default.png), default;
+    --pointer-cursor: url(./img/pointer.png), default;
     --font-display: HDMC;
     --font-mono: HDMM;
     --font-ui: RGMF;
@@ -32,17 +32,17 @@
 
 @font-face {
     font-family: HDMC;
-    src: url(/fonts/HDMicrobic-Condensed.otf);
+    src: url(./fonts/HDMicrobic-Condensed.otf);
 }
 
 @font-face {
     font-family: HDMM;
-    src: url(/fonts/HDMicrobic-Mono.otf);
+    src: url(./fonts/HDMicrobic-Mono.otf);
 }
 
 @font-face {
     font-family: RGMF;
-    src: url(/fonts/PPRightGroteskMono-Fine.otf);
+    src: url(./fonts/PPRightGroteskMono-Fine.otf);
 }
 
 * { box-sizing: border-box; }

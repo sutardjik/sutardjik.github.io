@@ -15,6 +15,7 @@
     --line-height: 1.5;
     --letter-spacing: 0.1em;
     --line: 1px dashed;
+    --space-mt: -20px;
     --space-xs: -10px;
     --space-sm: 20px;
     --space-md: 30px;
@@ -77,17 +78,12 @@ h2 {
     font-size: var(--space-lg);
 }
 
-h3 a {
+h3 {
     color: var(--text);
-    cursor: var(--pointer-cursor);
     font-family: var(--font-mono);
     font-weight: var(--font-weight);
     font-size: var(--space-md);
-    text-decoration: none;
 }
-
-a:hover { font-style: italic; }
-a:visited { color: var(--text); }
 
 p {
     color: var(--text);
@@ -95,6 +91,15 @@ p {
     font-weight: var(--font-weight);
     font-size: var(--space-sm);
 }
+
+a {
+    color: var(--text);
+    cursor: var(--pointer-cursor);
+    text-decoration: none;
+}
+
+a:hover { font-style: italic; }
+a:visited { color: var(--text); }
 
 .hr {
     border: none;
@@ -123,8 +128,9 @@ p {
     display: flex;
 }
 
-.mt { margin-top: var(--space-xs); }
+.mt { margin-top: var(--space-mt); }
 .mb { margin-bottom: var(--default); }
+.space { padding-bottom: var(--space-sm); }
 .pb-md { padding-bottom: var(--padding-md); }
 .pb-lg { padding-bottom: var(--padding-lg); }
 

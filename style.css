@@ -1,7 +1,7 @@
 :root {
     --background: #303B65;
     --text: #B0C3DD;
-    --selection: #485899;
+    --selection: #C7C7FE;
     --peach: #F8E1B0;
     --green: #86C095;
     --default-cursor: url(./img/default.png), default;
@@ -60,7 +60,7 @@ body {
 }
 
 ::selection {
-    color: var(--text);
+    color: var(--background);
     background: var(--selection);
 }
 

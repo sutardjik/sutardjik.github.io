@@ -5,7 +5,7 @@
     --peach: #F8E1B0;
     --green: #86C095;
     --default-cursor: url(./img/default.png), default;
-    --pointer-cursor: url(./img/pointer.png), default;
+    --pointer-cursor: url(./img/pointer.png), pointer;
     --font-display: HDMC;
     --font-mono: HDMM;
     --font-ui: RGMF;
